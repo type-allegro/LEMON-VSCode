@@ -8,11 +8,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/type-allegro/LEMON.git",
+    "url": "https://github.com/type-allegro/LEMON-VSCode.git",
     "directory": "extension"
   },
   "bugs": {
-    "url": "https://github.com/type-allegro/LEMON/issues"
+    "url": "https://github.com/type-allegro/LEMON-VSCode/issues"
   },
   "icon": "media/icon.png",
   "galleryBanner": {

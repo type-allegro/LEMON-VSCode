@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lemon-logo-dark.svg" />
-    <img src="docs/media/lemon-logo-light.svg" alt="LEMON" height="72" />
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lemon-vscode-logo-dark.svg" />
+    <img src="docs/media/lemon-vscode-logo-light.svg" alt="LEMON for VS Code" height="72" />
   </picture>
 </p>
 
@@ -33,7 +33,9 @@
   <sub>예제 프로젝트에서 Claude Code와 Cursor를 실제로 실행해 녹화한 화면입니다. 기다리는 시간은 잘라 냈고 일부 구간은 빠르게 재생합니다.</sub>
 </p>
 
-LEMON은 Claude Code, Codex, Cursor를 지원합니다. Claude Code와 Codex 작업은 LEMON에서 바로 시작할 수 있고, 터미널이나 Cursor에서 직접 시작한 세션도 함께 표시합니다. 에이전트의 기존 로그인을 그대로 쓰기 때문에 API 키가 필요 없습니다.
+LEMON for VS Code는 Claude Code, Codex, Cursor를 지원합니다. Claude Code와 Codex 작업은 LEMON에서 바로 시작할 수 있고, 터미널이나 Cursor에서 직접 시작한 세션도 함께 표시합니다. 에이전트의 기존 로그인을 그대로 쓰기 때문에 API 키가 필요 없습니다.
+
+데스크톱 앱은 [LEMON](https://github.com/type-allegro/LEMON)입니다. Claude Code나 Codex 대화에서 부르면 창이 열립니다. 앱과 확장은 별개의 프로그램이며 기록도 따로 보관합니다.
 
 ## 만든 이유
 
@@ -193,15 +195,15 @@ node scripts/verify.mjs --fast        # 서식, 타입, 린트, 단위 테스트
 node scripts/package-extension.mjs    # 현재 운영 체제용 VSIX를 out/에 생성
 ```
 
-| 폴더              | 내용                                   |
-| ----------------- | -------------------------------------- |
-| `extension/`      | VS Code 확장                           |
-| `host/`           | `lemon-host`                           |
-| `sdk/`            | TypeScript SDK                         |
-| `desktop/`, `ui/` | 더는 개발하지 않는 이전 독립 실행형 앱 |
+| 폴더              | 내용                                                                             |
+| ----------------- | -------------------------------------------------------------------------------- |
+| `extension/`      | VS Code 확장                                                                     |
+| `host/`           | `lemon-host`                                                                     |
+| `sdk/`            | TypeScript SDK                                                                   |
+| `desktop/`, `ui/` | 이전 데스크톱 앱. 지금은 [LEMON](https://github.com/type-allegro/LEMON)에서 개발 |
 
 명세는 [docs/extension.md](docs/extension.md), 주요 결정은 [docs/architecture.md](docs/architecture.md)에 있으며 모두 영어로 되어 있습니다. 문제를 발견하면 **LEMON: 로그 보기** 명령으로 연 로그를 첨부해 [이슈](../../issues)로 알려 주시기 바랍니다. 첨부하기 전에 로그에 공개하면 안 되는 내용이 있는지 확인하시기 바랍니다.
 
 ## 라이선스
 
-LEMON은 TYPE-ALLEGRO가 만들었으며 [MIT 라이선스](LICENSE.txt)로 배포합니다. Claude Code, Codex, Cursor는 각각 Anthropic, OpenAI, Anysphere의 제품입니다. LEMON은 이 회사들과 제휴 관계가 없습니다.
+LEMON for VS Code는 TYPE-ALLEGRO가 만들었으며 [MIT 라이선스](LICENSE.txt)로 배포합니다. Claude Code, Codex, Cursor는 각각 Anthropic, OpenAI, Anysphere의 제품입니다. LEMON은 이 회사들과 제휴 관계가 없습니다.

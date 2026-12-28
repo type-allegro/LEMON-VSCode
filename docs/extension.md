@@ -2352,7 +2352,7 @@ Real-session evidence (B22): `B22/fixes.png` with the four fixes in real session
 
 ### 20.3 What waits for the person
 
-One fact is the person's to give. Until then the item is BLOCKED for that fact alone, and its evidence names it with the resume point. On 2026-12-23 the person gave the three of B26: the license is MIT, the publisher is `type-allegro`, and the repository is `https://github.com/type-allegro/LEMON`. While that repository is private, the pictures of the packed README have an address that shows nothing. Only the person can make the publisher's account (Marketplace) and namespace (Open VSX) and publish.
+One fact is the person's to give. Until then the item is BLOCKED for that fact alone, and its evidence names it with the resume point. On 2026-12-23 the person gave the three of B26: the license is MIT, the publisher is `type-allegro`, and the repository is `https://github.com/type-allegro/LEMON-VSCode` (`type-allegro/LEMON` until 2026-12-29, now the desktop app). While that repository is private, the pictures of the packed README have an address that shows nothing. Only the person can make the publisher's account (Marketplace) and namespace (Open VSX) and publish.
 
 | Fact  | Item | Now                     | Resume point |
 | ----- | ---- | ----------------------- | ------------ |

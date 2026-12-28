@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lemon-logo-dark.svg" />
-    <img src="docs/media/lemon-logo-light.svg" alt="LEMON" height="72" />
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lemon-vscode-logo-dark.svg" />
+    <img src="docs/media/lemon-vscode-logo-light.svg" alt="LEMON for VS Code" height="72" />
   </picture>
 </p>
 
@@ -33,7 +33,9 @@
   <sub>Real Claude Code and Cursor sessions on a small example project. Waiting time is cut, and some parts are sped up.</sub>
 </p>
 
-LEMON works with Claude Code, Codex and Cursor. It starts tasks in Claude Code and Codex, and it follows the sessions you start yourself in a terminal or in Cursor. The agents keep using the logins they already have, so LEMON never asks for an API key.
+LEMON for VS Code works with Claude Code, Codex and Cursor. It starts tasks in Claude Code and Codex, and it follows the sessions you start yourself in a terminal or in Cursor. The agents keep using the logins they already have, so LEMON never asks for an API key.
+
+There is also a desktop app, [LEMON](https://github.com/type-allegro/LEMON), which opens from a Claude Code or Codex conversation. The app and the extension are separate programs, and each keeps its own records.
 
 ## Why LEMON
 
@@ -193,15 +195,15 @@ node scripts/verify.mjs --fast        # format, types, lint and unit tests
 node scripts/package-extension.mjs    # builds the VSIX for this system into out/
 ```
 
-| Folder            | Contents                                                |
-| ----------------- | ------------------------------------------------------- |
-| `extension/`      | the VS Code extension                                   |
-| `host/`           | `lemon-host`                                            |
-| `sdk/`            | the TypeScript SDK                                      |
-| `desktop/`, `ui/` | an earlier standalone app, which is no longer developed |
+| Folder            | Contents                                                                                |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| `extension/`      | the VS Code extension                                                                   |
+| `host/`           | `lemon-host`                                                                            |
+| `sdk/`            | the TypeScript SDK                                                                      |
+| `desktop/`, `ui/` | an earlier desktop app, now developed in [LEMON](https://github.com/type-allegro/LEMON) |
 
 [docs/extension.md](docs/extension.md) is the specification, and [docs/architecture.md](docs/architecture.md) records the main decisions. To report a problem, open an [issue](../../issues) with the output of **LEMON: Show Log**. Check the log for anything private first.
 
 ## License
 
-LEMON is made by TYPE-ALLEGRO and is available under the [MIT license](LICENSE.txt). Claude Code, Codex and Cursor are products of Anthropic, OpenAI and Anysphere. LEMON is not affiliated with them.
+LEMON for VS Code is made by TYPE-ALLEGRO and is available under the [MIT license](LICENSE.txt). Claude Code, Codex and Cursor are products of Anthropic, OpenAI and Anysphere. LEMON is not affiliated with them.
